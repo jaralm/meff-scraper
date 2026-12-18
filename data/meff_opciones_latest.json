@@ -1,365 +1,358 @@
 {
   "meta": {
-    "fecha_boletin": "16/12/26",
-    "generado": "17/12/2026 09:21",
+    "fecha_boletin": "17/12/26",
+    "generado": "18/12/2026 09:14",
     "fuente": "MEFF — Mercado Oficial de Futuros y Opciones Financieros en España"
   },
   "totales": {
     "subyacentes": 55,
-    "vol_total": 168913,
-    "oi_total": 6584494
+    "vol_total": 112310,
+    "oi_total": 6657309
   },
   "top10_volumen": [
     {
       "accion": "SANTANDER",
       "tipo": "PUT",
       "strike": "",
-      "fecha_vencimiento": "Feb.-27 9,50",
-      "volumen": 55000,
-      "oi": 55200,
-      "spot": 999.0
+      "fecha_vencimiento": "Dic.-26 10,00",
+      "volumen": 23101,
+      "oi": 29080,
+      "spot": 1017.0
+    },
+    {
+      "accion": "TELEFONICA",
+      "tipo": "CALL",
+      "strike": "",
+      "fecha_vencimiento": "Dic.-26 3,60",
+      "volumen": 20000,
+      "oi": 101787,
+      "spot": 358.0
     },
     {
       "accion": "IBERDROLA",
       "tipo": "PUT",
       "strike": "",
       "fecha_vencimiento": "Mar.-27 22,00",
-      "volumen": 42002,
-      "oi": 59003,
-      "spot": 2304.0
+      "volumen": 13500,
+      "oi": 72503,
+      "spot": 233.0
     },
     {
-      "accion": "TELEFONICA",
+      "accion": "MERLIN",
       "tipo": "CALL",
       "strike": "",
-      "fecha_vencimiento": "Dic.-26 3,50",
-      "volumen": 15000,
-      "oi": 60007,
-      "spot": 355.0
+      "fecha_vencimiento": "Mar.-27 13,50",
+      "volumen": 12500,
+      "oi": 25000,
+      "spot": 111.0
     },
     {
-      "accion": "SANTANDER",
+      "accion": "MERLIN",
       "tipo": "PUT",
       "strike": "",
-      "fecha_vencimiento": "Dic.-26 10,00",
-      "volumen": 10045,
-      "oi": 29060,
-      "spot": 999.0
-    },
-    {
-      "accion": "SANTANDER",
-      "tipo": "PUT",
-      "strike": "",
-      "fecha_vencimiento": "Jun.-29 8,00",
-      "volumen": 9500,
-      "oi": 9500,
-      "spot": 999.0
+      "fecha_vencimiento": "Mar.-27 9,50",
+      "volumen": 12500,
+      "oi": 25000,
+      "spot": 111.0
     },
     {
       "accion": "SANTANDER",
       "tipo": "PUT",
       "strike": "",
       "fecha_vencimiento": "Feb.-27 10,00",
-      "volumen": 8550,
-      "oi": 69500,
-      "spot": 999.0
-    },
-    {
-      "accion": "BBVA",
-      "tipo": "CALL",
-      "strike": "",
-      "fecha_vencimiento": "Mar.-27 21,50",
-      "volumen": 4000,
-      "oi": 4010,
-      "spot": 2034.0
-    },
-    {
-      "accion": "BBVA",
-      "tipo": "PUT",
-      "strike": "",
-      "fecha_vencimiento": "Mar.-27 17,50",
-      "volumen": 4000,
-      "oi": 4260,
-      "spot": 2034.0
+      "volumen": 11500,
+      "oi": 81000,
+      "spot": 1017.0
     },
     {
       "accion": "SANTANDER",
       "tipo": "PUT",
       "strike": "",
-      "fecha_vencimiento": "Jun.-28 7,00",
-      "volumen": 4000,
-      "oi": 19500,
-      "spot": 999.0
+      "fecha_vencimiento": "Mar.-27 10,00",
+      "volumen": 10000,
+      "oi": 26025,
+      "spot": 1017.0
     },
     {
-      "accion": "REPSOL",
+      "accion": "MERLIN",
       "tipo": "PUT",
       "strike": "",
-      "fecha_vencimiento": "Dic.-26 28,00",
-      "volumen": 3502,
-      "oi": 1134,
-      "spot": 2611.0
+      "fecha_vencimiento": "Mar.-27 11,00",
+      "volumen": 5023,
+      "oi": 5223,
+      "spot": 111.0
+    },
+    {
+      "accion": "LABORAT. ROVI",
+      "tipo": "CALL",
+      "strike": "",
+      "fecha_vencimiento": "Dic.-26 66,00",
+      "volumen": 750,
+      "oi": 1,
+      "spot": 664.0
+    },
+    {
+      "accion": "GRIFOLS",
+      "tipo": "PUT",
+      "strike": "",
+      "fecha_vencimiento": "Mar.-27 9,00",
+      "volumen": 303,
+      "oi": 1276,
+      "spot": 935.0
     }
   ],
   "vol_por_subyacente": [
     {
       "accion": "SANTANDER",
-      "vol_call": 1708,
-      "vol_put": 87422,
-      "vol_total": 89130,
-      "oi_total": 1835847
+      "vol_call": 164,
+      "vol_put": 44991,
+      "vol_total": 45155,
+      "oi_total": 1857617
     },
     {
-      "accion": "IBERDROLA",
-      "vol_call": 1139,
-      "vol_put": 42004,
-      "vol_total": 43143,
-      "oi_total": 969761
+      "accion": "MERLIN",
+      "vol_call": 12500,
+      "vol_put": 17534,
+      "vol_total": 30034,
+      "oi_total": 87360
     },
     {
       "accion": "TELEFONICA",
-      "vol_call": 15298,
-      "vol_put": 34,
-      "vol_total": 15332,
-      "oi_total": 1820530
-    },
-    {
-      "accion": "BBVA",
-      "vol_call": 4129,
-      "vol_put": 4070,
-      "vol_total": 8199,
-      "oi_total": 657459
-    },
-    {
-      "accion": "REPSOL",
-      "vol_call": 2640,
-      "vol_put": 3543,
-      "vol_total": 6183,
-      "oi_total": 710310
-    },
-    {
-      "accion": "MINI IBEX-35",
-      "vol_call": 2768,
+      "vol_call": 20093,
       "vol_put": 99,
-      "vol_total": 2867,
-      "oi_total": 122179
+      "vol_total": 20192,
+      "oi_total": 1830608
     },
     {
-      "accion": "SACYR",
-      "vol_call": 0,
-      "vol_put": 1000,
-      "vol_total": 1000,
-      "oi_total": 1943
-    },
-    {
-      "accion": "SOLARIA",
-      "vol_call": 0,
-      "vol_put": 872,
-      "vol_total": 872,
-      "oi_total": 2064
+      "accion": "IBERDROLA",
+      "vol_call": 2,
+      "vol_put": 13501,
+      "vol_total": 13503,
+      "oi_total": 983262
     },
     {
       "accion": "GRIFOLS",
-      "vol_call": 200,
-      "vol_put": 316,
-      "vol_total": 516,
-      "oi_total": 22646
+      "vol_call": 1,
+      "vol_put": 809,
+      "vol_total": 810,
+      "oi_total": 23093
     },
     {
-      "accion": "COLONIAL",
-      "vol_call": 43,
-      "vol_put": 377,
-      "vol_total": 420,
-      "oi_total": 3880
-    },
-    {
-      "accion": "SIEMENS",
-      "vol_call": 336,
+      "accion": "LABORAT. ROVI",
+      "vol_call": 765,
       "vol_put": 0,
-      "vol_total": 336,
-      "oi_total": 504
+      "vol_total": 765,
+      "oi_total": 1892
     },
     {
-      "accion": "B.SABADELL",
-      "vol_call": 0,
-      "vol_put": 197,
-      "vol_total": 197,
-      "oi_total": 12556
-    },
-    {
-      "accion": "FLUIDRA",
-      "vol_call": 0,
-      "vol_put": 155,
-      "vol_total": 155,
-      "oi_total": 1097
-    },
-    {
-      "accion": "CAIXABANK",
-      "vol_call": 0,
-      "vol_put": 116,
-      "vol_total": 116,
-      "oi_total": 128012
-    },
-    {
-      "accion": "ARCELORMITTAL",
-      "vol_call": 4,
-      "vol_put": 92,
-      "vol_total": 96,
-      "oi_total": 1956
-    },
-    {
-      "accion": "ENDESA",
-      "vol_call": 26,
-      "vol_put": 30,
-      "vol_total": 56,
-      "oi_total": 10162
-    },
-    {
-      "accion": "IAG",
-      "vol_call": 11,
-      "vol_put": 23,
-      "vol_total": 34,
-      "oi_total": 39721
-    },
-    {
-      "accion": "MAPFRE",
-      "vol_call": 0,
-      "vol_put": 32,
-      "vol_total": 32,
-      "oi_total": 4979
-    },
-    {
-      "accion": "INDRA",
-      "vol_call": 27,
-      "vol_put": 2,
-      "vol_total": 29,
-      "oi_total": 2926
+      "accion": "BBVA",
+      "vol_call": 114,
+      "vol_put": 192,
+      "vol_total": 306,
+      "oi_total": 657475
     },
     {
       "accion": "FERROVIAL",
       "vol_call": 0,
-      "vol_put": 25,
-      "vol_total": 25,
-      "oi_total": 30114
+      "vol_put": 306,
+      "vol_total": 306,
+      "oi_total": 30119
     },
     {
-      "accion": "ACERINOX",
-      "vol_call": 0,
-      "vol_put": 22,
-      "vol_total": 22,
-      "oi_total": 7662
-    },
-    {
-      "accion": "REDEIA",
-      "vol_call": 18,
-      "vol_put": 3,
-      "vol_total": 21,
-      "oi_total": 3154
-    },
-    {
-      "accion": "MERLIN",
-      "vol_call": 2,
-      "vol_put": 17,
-      "vol_total": 19,
-      "oi_total": 57368
-    },
-    {
-      "accion": "ACS",
-      "vol_call": 10,
-      "vol_put": 8,
-      "vol_total": 18,
-      "oi_total": 7163
-    },
-    {
-      "accion": "ACCIONA ENERGIA",
-      "vol_call": 0,
-      "vol_put": 16,
-      "vol_total": 16,
-      "oi_total": 110
+      "accion": "MINI IBEX-35",
+      "vol_call": 171,
+      "vol_put": 112,
+      "vol_total": 283,
+      "oi_total": 119642
     },
     {
       "accion": "INDITEX",
+      "vol_call": 151,
+      "vol_put": 1,
+      "vol_total": 152,
+      "oi_total": 37662
+    },
+    {
+      "accion": "SACYR",
+      "vol_call": 0,
+      "vol_put": 150,
+      "vol_total": 150,
+      "oi_total": 1943
+    },
+    {
+      "accion": "REPSOL",
+      "vol_call": 90,
+      "vol_put": 25,
+      "vol_total": 115,
+      "oi_total": 710335
+    },
+    {
+      "accion": "INDRA",
+      "vol_call": 84,
+      "vol_put": 1,
+      "vol_total": 85,
+      "oi_total": 2926
+    },
+    {
+      "accion": "REDEIA",
+      "vol_call": 82,
+      "vol_put": 0,
+      "vol_total": 82,
+      "oi_total": 3169
+    },
+    {
+      "accion": "ATRESMEDIA",
+      "vol_call": 0,
+      "vol_put": 72,
+      "vol_total": 72,
+      "oi_total": 263
+    },
+    {
+      "accion": "IAG",
+      "vol_call": 12,
+      "vol_put": 56,
+      "vol_total": 68,
+      "oi_total": 39720
+    },
+    {
+      "accion": "ACERINOX",
+      "vol_call": 13,
+      "vol_put": 49,
+      "vol_total": 62,
+      "oi_total": 7673
+    },
+    {
+      "accion": "ACS",
+      "vol_call": 26,
+      "vol_put": 23,
+      "vol_total": 49,
+      "oi_total": 7212
+    },
+    {
+      "accion": "COLONIAL",
+      "vol_call": 10,
+      "vol_put": 6,
+      "vol_total": 16,
+      "oi_total": 3896
+    },
+    {
+      "accion": "AMADEUS",
       "vol_call": 2,
-      "vol_put": 13,
-      "vol_total": 15,
-      "oi_total": 37510
+      "vol_put": 11,
+      "vol_total": 13,
+      "oi_total": 15934
+    },
+    {
+      "accion": "B.SABADELL",
+      "vol_call": 1,
+      "vol_put": 10,
+      "vol_total": 11,
+      "oi_total": 12559
     },
     {
       "accion": "BANKINTER",
       "vol_call": 0,
-      "vol_put": 10,
-      "vol_total": 10,
-      "oi_total": 5808
+      "vol_put": 11,
+      "vol_total": 11,
+      "oi_total": 5809
     },
     {
-      "accion": "PUIG",
+      "accion": "ENDESA",
       "vol_call": 10,
       "vol_put": 0,
       "vol_total": 10,
-      "oi_total": 4923
-    },
-    {
-      "accion": "ACCIONA",
-      "vol_call": 0,
-      "vol_put": 9,
-      "vol_total": 9,
-      "oi_total": 341
-    },
-    {
-      "accion": "CELLNEX",
-      "vol_call": 4,
-      "vol_put": 5,
-      "vol_total": 9,
-      "oi_total": 26852
-    },
-    {
-      "accion": "ENAGAS",
-      "vol_call": 0,
-      "vol_put": 7,
-      "vol_total": 7,
-      "oi_total": 13699
-    },
-    {
-      "accion": "PHARMA MAR",
-      "vol_call": 0,
-      "vol_put": 5,
-      "vol_total": 5,
-      "oi_total": 49
-    },
-    {
-      "accion": "EBRO FOODS",
-      "vol_call": 1,
-      "vol_put": 3,
-      "vol_total": 4,
-      "oi_total": 42
-    },
-    {
-      "accion": "FCC",
-      "vol_call": 0,
-      "vol_put": 3,
-      "vol_total": 3,
-      "oi_total": 2103
+      "oi_total": 10172
     },
     {
       "accion": "NATURGY",
-      "vol_call": 0,
-      "vol_put": 3,
-      "vol_total": 3,
-      "oi_total": 6770
+      "vol_call": 10,
+      "vol_put": 0,
+      "vol_total": 10,
+      "oi_total": 6772
     },
     {
       "accion": "AENA",
       "vol_call": 0,
-      "vol_put": 2,
-      "vol_total": 2,
-      "oi_total": 1876
+      "vol_put": 9,
+      "vol_total": 9,
+      "oi_total": 1873
     },
     {
-      "accion": "LABORAT. ROVI",
+      "accion": "CELLNEX",
+      "vol_call": 0,
+      "vol_put": 7,
+      "vol_total": 7,
+      "oi_total": 26857
+    },
+    {
+      "accion": "MAPFRE",
+      "vol_call": 0,
+      "vol_put": 7,
+      "vol_total": 7,
+      "oi_total": 4979
+    },
+    {
+      "accion": "TECNICAS REUNIDAS",
+      "vol_call": 5,
+      "vol_put": 2,
+      "vol_total": 7,
+      "oi_total": 283
+    },
+    {
+      "accion": "PUIG",
+      "vol_call": 5,
+      "vol_put": 0,
+      "vol_total": 5,
+      "oi_total": 4928
+    },
+    {
+      "accion": "VISCOFAN",
+      "vol_call": 0,
+      "vol_put": 4,
+      "vol_total": 4,
+      "oi_total": 286
+    },
+    {
+      "accion": "EBRO FOODS",
+      "vol_call": 0,
+      "vol_put": 3,
+      "vol_total": 3,
+      "oi_total": 45
+    },
+    {
+      "accion": "ENAGAS",
+      "vol_call": 0,
+      "vol_put": 3,
+      "vol_total": 3,
+      "oi_total": 13696
+    },
+    {
+      "accion": "ACCIONA",
       "vol_call": 0,
       "vol_put": 2,
       "vol_total": 2,
-      "oi_total": 2647
+      "oi_total": 339
+    },
+    {
+      "accion": "ARCELORMITTAL",
+      "vol_call": 2,
+      "vol_put": 0,
+      "vol_total": 2,
+      "oi_total": 1956
+    },
+    {
+      "accion": "PHARMA MAR",
+      "vol_call": 1,
+      "vol_put": 0,
+      "vol_total": 1,
+      "oi_total": 50
+    },
+    {
+      "accion": "ACCIONA ENERGIA",
+      "vol_call": 0,
+      "vol_put": 0,
+      "vol_total": 0,
+      "oi_total": 110
     },
     {
       "accion": "AIR LIQUID",
@@ -383,18 +376,11 @@
       "oi_total": 11
     },
     {
-      "accion": "AMADEUS",
+      "accion": "CAIXABANK",
       "vol_call": 0,
       "vol_put": 0,
       "vol_total": 0,
-      "oi_total": 15936
-    },
-    {
-      "accion": "ATRESMEDIA",
-      "vol_call": 0,
-      "vol_put": 0,
-      "vol_total": 0,
-      "oi_total": 263
+      "oi_total": 128012
     },
     {
       "accion": "CIE AUTOMOTIVE",
@@ -416,6 +402,20 @@
       "vol_put": 0,
       "vol_total": 0,
       "oi_total": 10
+    },
+    {
+      "accion": "FCC",
+      "vol_call": 0,
+      "vol_put": 0,
+      "vol_total": 0,
+      "oi_total": 2103
+    },
+    {
+      "accion": "FLUIDRA",
+      "vol_call": 0,
+      "vol_put": 0,
+      "vol_total": 0,
+      "oi_total": 1097
     },
     {
       "accion": "HBX",
@@ -453,11 +453,18 @@
       "oi_total": 540
     },
     {
-      "accion": "TECNICAS REUNIDAS",
+      "accion": "SIEMENS",
       "vol_call": 0,
       "vol_put": 0,
       "vol_total": 0,
-      "oi_total": 276
+      "oi_total": 504
+    },
+    {
+      "accion": "SOLARIA",
+      "vol_call": 0,
+      "vol_put": 0,
+      "vol_total": 0,
+      "oi_total": 2064
     },
     {
       "accion": "TOTAL",
@@ -479,23 +486,16 @@
       "vol_put": 0,
       "vol_total": 0,
       "oi_total": 42
-    },
-    {
-      "accion": "VISCOFAN",
-      "vol_call": 0,
-      "vol_put": 0,
-      "vol_total": 0,
-      "oi_total": 282
     }
   ],
-  "mini_ibex_spot": 186438.0,
+  "mini_ibex_spot": 188382.0,
   "mini_ibex_por_strike": [
     {
       "strike": 0.0,
-      "vol_call": 2768,
-      "vol_put": 99,
-      "oi_call": 70213,
-      "oi_put": 51966
+      "vol_call": 171,
+      "vol_put": 112,
+      "oi_call": 67625,
+      "oi_put": 52017
     }
   ],
   "mini_ibex_top5": [
@@ -503,41 +503,41 @@
       "rank": 1,
       "tipo": "CALL",
       "strike": "",
-      "fecha_vencimiento": "Dic.-26 18.500",
-      "volumen": 2689,
-      "oi": 5590
+      "fecha_vencimiento": "Ene.-27 20.000",
+      "volumen": 50,
+      "oi": 50
     },
     {
       "rank": 2,
       "tipo": "PUT",
       "strike": "",
-      "fecha_vencimiento": "Dic.-28 17.800",
-      "volumen": 30,
-      "oi": 30
+      "fecha_vencimiento": "Ene.-27 16.400",
+      "volumen": 40,
+      "oi": 100
     },
     {
       "rank": 3,
-      "tipo": "CALL",
+      "tipo": "PUT",
       "strike": "",
-      "fecha_vencimiento": "Ene.-27 19.400",
-      "volumen": 29,
-      "oi": 102
+      "fecha_vencimiento": "Dic.-26 18.500",
+      "volumen": 14,
+      "oi": 422
     },
     {
       "rank": 4,
-      "tipo": "PUT",
+      "tipo": "CALL",
       "strike": "",
-      "fecha_vencimiento": "Feb.-27 18.700",
-      "volumen": 20,
-      "oi": 20
+      "fecha_vencimiento": "Dic.-26 18.900",
+      "volumen": 13,
+      "oi": 12
     },
     {
       "rank": 5,
       "tipo": "CALL",
       "strike": "",
-      "fecha_vencimiento": "Mar.-27 20.300",
-      "volumen": 10,
-      "oi": 11
+      "fecha_vencimiento": "Ene.-27 19.500",
+      "volumen": 12,
+      "oi": 106
     }
   ]
 }
